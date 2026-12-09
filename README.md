@@ -25,8 +25,8 @@ the author.
 Linux / macOS:
 
 ```bash
-git clone https://github.com/D-Eminence/company-policy-rag.git company-policy-qa
-cd company-policy-qa
+git clone https://github.com/D-Eminence/company-policy-rag.git
+cd company-policy-rag
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -37,8 +37,8 @@ python -m app.main
 Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/D-Eminence/company-policy-rag.git company-policy-qa
-cd company-policy-qa
+git clone https://github.com/D-Eminence/company-policy-rag.git
+cd company-policy-rag
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
