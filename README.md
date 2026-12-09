@@ -25,7 +25,7 @@ the author.
 Linux / macOS:
 
 ```bash
-git clone <repository-url> company-policy-qa
+git clone https://github.com/D-Eminence/company-policy-rag.git company-policy-qa
 cd company-policy-qa
 python3 -m venv .venv
 source .venv/bin/activate
@@ -37,7 +37,7 @@ python -m app.main
 Windows (PowerShell):
 
 ```powershell
-git clone <repository-url> company-policy-qa
+git clone https://github.com/D-Eminence/company-policy-rag.git company-policy-qa
 cd company-policy-qa
 python -m venv .venv
 .venv\Scripts\Activate.ps1
