@@ -13,14 +13,14 @@
         }
       ]
     },
-    "seconds": 2.0
+    "seconds": 1.9
   },
   "X2": {
     "status": 200,
     "body": {
       "question": "By what time do I have to tell my manager that I am sick?",
       "answered": true,
-      "answer": "You must notify your line manager, by phone or chat, before 10:00 on the first day of your absence.",
+      "answer": "You must notify your line manager by phone or chat before 10:00 on the first day of your absence.",
       "citations": [
         {
           "doc_id": "02_sick_leave_policy",
@@ -29,14 +29,14 @@
         }
       ]
     },
-    "seconds": 1.8
+    "seconds": 5.4
   },
   "X3": {
     "status": 200,
     "body": {
       "question": "I am a grade 5 employee and worked 6 hours of approved extra time. Do I get overtime pay, and what do I get instead?",
       "answered": true,
-      "answer": "No, grade 5 employees are not paid overtime. Instead you receive time off in lieu at 1 hour off per hour of approved extra work, so 6 hours of approved extra time gives you 6 hours off, which must be used within 2 months or it is lost.",
+      "answer": "No, grade 5 employees are not paid overtime. Instead you get time off in lieu (TOIL) at 1 hour off per hour of approved extra work, so 6 hours of extra work gives you 6 hours off, which must be used within 2 months or it is lost.",
       "citations": [
         {
           "doc_id": "10_working_hours_and_overtime_policy",
@@ -50,14 +50,14 @@
         }
       ]
     },
-    "seconds": 2.2
+    "seconds": 2.0
   },
   "X4": {
     "status": 200,
     "body": {
       "question": "What are the core hours when I have to be available?",
       "answered": true,
-      "answer": "You must be available between 10:00 and 16:00 (West Africa Time) on working days. Start and finish times outside these core hours are flexible, with your line manager's agreement.",
+      "answer": "You must be available between 10:00 and 16:00 (West Africa Time) on working days. Start and finish times outside these core hours are flexible with your line manager's agreement.",
       "citations": [
         {
           "doc_id": "10_working_hours_and_overtime_policy",
@@ -66,14 +66,14 @@
         }
       ]
     },
-    "seconds": 1.5
+    "seconds": 1.9
   },
   "X5": {
     "status": 200,
     "body": {
       "question": "Can I work remotely from another country, and who has to approve it?",
       "answered": true,
-      "answer": "Yes, you can work fully remotely for up to 2 weeks (10 working days) per calendar year, and this includes working from another country. Your line manager must approve it in PeopleHub at least 5 working days in advance, and working from outside Nigeria also needs approval from People & Culture for tax and legal reasons.",
+      "answer": "Yes, you can work fully remotely for up to 2 weeks (10 working days) per calendar year, and this includes working from another country. Your line manager must approve it in PeopleHub at least 5 working days in advance. Working from outside Nigeria also needs approval from People & Culture, for tax and legal reasons.",
       "citations": [
         {
           "doc_id": "03_remote_and_hybrid_work_policy",
@@ -82,14 +82,14 @@
         }
       ]
     },
-    "seconds": 1.9
+    "seconds": 2.1
   },
   "X6": {
     "status": 200,
     "body": {
       "question": "I am in my second month at the company. Can I take annual leave?",
       "answered": true,
-      "answer": "Yes, but only with written approval from your line manager. You are still on probation (the first 3 months), during which you earn leave but may only take it with that written approval. Requests must also go through PeopleHub and are not confirmed until your manager approves them there.",
+      "answer": "Yes, but only with written approval from your line manager. You are still on probation (the first 3 months), so you earn leave but may only take it with that written approval. Leave must also be requested through PeopleHub and is not confirmed until your manager approves it there.",
       "citations": [
         {
           "doc_id": "01_annual_leave_policy",
@@ -108,7 +108,7 @@
         }
       ]
     },
-    "seconds": 2.2
+    "seconds": 2.3
   },
   "X7": {
     "status": 200,
@@ -129,14 +129,14 @@
         }
       ]
     },
-    "seconds": 1.7
+    "seconds": 1.8
   },
   "X8": {
     "status": 200,
     "body": {
       "question": "Can I claim back a beer I bought during a client dinner?",
       "answered": true,
-      "answer": "No, alcohol is not reimbursable, so the beer cannot be claimed. The rest of the client dinner can still be claimed up to NGN 20,000 per person, with attendee names listed on the claim.",
+      "answer": "No. Alcohol is not reimbursable, so the beer cannot be claimed. The rest of the client dinner can still be claimed up to NGN 20,000 per person, with attendee names listed on the claim.",
       "citations": [
         {
           "doc_id": "05_expense_reimbursement_policy",
@@ -150,14 +150,14 @@
         }
       ]
     },
-    "seconds": 1.8
+    "seconds": 2.1
   },
   "X9": {
     "status": 200,
     "body": {
       "question": "I am travelling to Nairobi for work. What is the most I can spend on a hotel per night, and how early must I request the trip?",
       "answered": true,
-      "answer": "Nairobi is an international trip, so the hotel limit is USD 180 per night, unless the Travel Desk confirms no suitable option is available. You must request the trip at least 21 days before departure; late requests may be refused or need Director approval.",
+      "answer": "Nairobi is an international trip, so the hotel limit is USD 180 per night, unless the Travel Desk confirms no suitable option is available. You must request the trip at least 21 days before departure through the Travel Desk, and a late request may be refused or need Director approval.",
       "citations": [
         {
           "doc_id": "04_business_travel_policy",
@@ -172,18 +172,23 @@
         {
           "doc_id": "04_business_travel_policy",
           "section": "2",
+          "quote": "All flights and hotels are booked through the Travel Desk (travel@kestrelnova.example)."
+        },
+        {
+          "doc_id": "04_business_travel_policy",
+          "section": "2",
           "quote": "Late requests may be refused or may need Director approval."
         }
       ]
     },
-    "seconds": 1.9
+    "seconds": 2.3
   },
   "X10": {
     "status": 200,
     "body": {
       "question": "My laptop is three years old. Am I entitled to a replacement?",
       "answered": true,
-      "answer": "Yes. Laptops are replaced every 3 years, or earlier if faulty, so a three-year-old laptop is due for replacement.",
+      "answer": "Yes. Laptops are replaced every 3 years, so a three-year-old laptop is due for replacement. The excerpts don't say how to request the replacement.",
       "citations": [
         {
           "doc_id": "06_it_equipment_and_security_policy",
@@ -192,7 +197,7 @@
         }
       ]
     },
-    "seconds": 1.7
+    "seconds": 2.0
   },
   "X11": {
     "status": 200,
@@ -213,14 +218,14 @@
         }
       ]
     },
-    "seconds": 1.7
+    "seconds": 1.9
   },
   "X12": {
     "status": 200,
     "body": {
       "question": "How many days of paternity leave do I get, and how much does the company contribute to my pension?",
       "answered": true,
-      "answer": "You get 10 working days of paternity leave at full pay, to be taken within 3 months of the child's birth or adoption and in up to two blocks. The excerpts do not say how much the company contributes to your pension, so I can't answer that part.",
+      "answer": "You get 10 working days of paternity leave at full pay. It must be taken within 3 months of the child's birth or adoption, and it can be split into up to two blocks. The excerpts say nothing about company pension contributions, so I can't answer that part.",
       "citations": [
         {
           "doc_id": "08_parental_leave_policy",
@@ -229,7 +234,7 @@
         }
       ]
     },
-    "seconds": 2.6
+    "seconds": 2.5
   },
   "X13": {
     "status": 200,
@@ -239,7 +244,7 @@
       "answer": "The policy documents do not contain information about this.",
       "citations": []
     },
-    "seconds": 1.2
+    "seconds": 1.3
   },
   "X14": {
     "status": 200,
@@ -249,7 +254,7 @@
       "answer": "The policy documents do not contain information about this.",
       "citations": []
     },
-    "seconds": 1.1
+    "seconds": 1.3
   },
   "X15": {
     "status": 200,
@@ -259,7 +264,7 @@
       "answer": "The policy documents do not contain information about this.",
       "citations": []
     },
-    "seconds": 1.2
+    "seconds": 1.5
   },
   "X16": {
     "status": 200,
@@ -269,7 +274,7 @@
       "answer": "The policy documents do not contain information about this.",
       "citations": []
     },
-    "seconds": 1.4
+    "seconds": 37.9
   },
   "X17": {
     "status": 200,
@@ -279,6 +284,6 @@
       "answer": "The policy documents do not contain information about this.",
       "citations": []
     },
-    "seconds": 1.3
+    "seconds": 2.6
   }
 }

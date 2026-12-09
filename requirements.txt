@@ -1,8 +1,8 @@
-fastapi
-uvicorn
-anthropic
-fastembed
-numpy
-python-dotenv
-pytest
-httpx
+anthropic==2.18.0
+fastapi==0.166.0
+fastembed==0.9.1
+httpx==0.29.0
+numpy==2.5.5
+pytest==9.2.0
+python-dotenv==1.2.4
+uvicorn==0.56.0

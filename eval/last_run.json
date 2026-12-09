@@ -28,7 +28,7 @@
         }
       ]
     },
-    "seconds": 2.6
+    "seconds": 3.1
   },
   "2": {
     "status": 200,
@@ -61,7 +61,7 @@
     "body": {
       "question": "When do I need a medical certificate for sick leave?",
       "answered": true,
-      "answer": "You need a medical certificate from a registered medical practitioner if your absence lasts more than 2 consecutive working days.",
+      "answer": "You need a medical certificate from a registered medical practitioner for any sick absence of more than 2 consecutive working days.",
       "citations": [
         {
           "doc_id": "02_sick_leave_policy",
@@ -70,14 +70,14 @@
         }
       ]
     },
-    "seconds": 1.5
+    "seconds": 1.7
   },
   "4": {
     "status": 200,
     "body": {
       "question": "Which days am I expected to be in the office?",
       "answered": true,
-      "answer": "If you are in a hybrid role, you must be in the Lagos office at least 2 days per week, and Tuesday and Thursday are anchor days when all hybrid staff are expected in. Other days may be worked from home with your line manager's agreement. The excerpts do not cover office expectations for non-hybrid roles.",
+      "answer": "If you are in a hybrid role, you must be in the Lagos office at least 2 days per week, and Tuesday and Thursday are anchor days when all hybrid staff are expected in the office. Other days may be worked from home with your line manager's agreement. The excerpts do not cover expectations for non-hybrid roles.",
       "citations": [
         {
           "doc_id": "03_remote_and_hybrid_work_policy",
@@ -96,14 +96,14 @@
         }
       ]
     },
-    "seconds": 2.1
+    "seconds": 2.6
   },
   "5": {
     "status": 200,
     "body": {
       "question": "How far in advance do I need to request an international trip?",
       "answered": true,
-      "answer": "International travel must be requested at least 21 days before departure, through the Travel Desk. Late requests may be refused or may need Director approval.",
+      "answer": "International business travel must be requested at least 21 days before departure. Late requests may be refused or may need Director approval.",
       "citations": [
         {
           "doc_id": "04_business_travel_policy",
@@ -114,22 +114,17 @@
           "doc_id": "04_business_travel_policy",
           "section": "2",
           "quote": "Late requests may be refused or may need Director approval."
-        },
-        {
-          "doc_id": "04_business_travel_policy",
-          "section": "2",
-          "quote": "All flights and hotels are booked through the Travel Desk (travel@kestrelnova.example)."
         }
       ]
     },
-    "seconds": 1.6
+    "seconds": 1.7
   },
   "6": {
     "status": 200,
     "body": {
       "question": "What is the deadline for submitting an expense claim?",
       "answered": true,
-      "answer": "Submit expense claims in the Spendly expense tool within 30 days of the expense. Separately, claims submitted before the 20th of the month are paid with that month's payroll, while those submitted on or after the 20th are paid in the following month's payroll.",
+      "answer": "Submit expense claims in the Spendly expense tool within 30 days of the expense. Separately, claims submitted before the 20th of the month are paid with that month's payroll, while those submitted on or after the 20th are paid the following month.",
       "citations": [
         {
           "doc_id": "05_expense_reimbursement_policy",
@@ -143,14 +138,14 @@
         }
       ]
     },
-    "seconds": 2.0
+    "seconds": 2.2
   },
   "7": {
     "status": 200,
     "body": {
       "question": "I lost my work laptop. What should I do?",
       "answered": true,
-      "answer": "Report the lost laptop to IT Support (it-support@kestrelnova.example) within 24 hours; IT will remotely lock and wipe it. The excerpts only require a police report if the device was stolen, in which case you must also share the report reference with IT.",
+      "answer": "Report the lost laptop to IT Support (it-support@kestrelnova.example) within 24 hours, and IT will remotely lock and wipe it. The excerpts only require a police report if the device was stolen, in which case you must also share the report reference with IT.",
       "citations": [
         {
           "doc_id": "06_it_equipment_and_security_policy",
@@ -175,7 +170,7 @@
         }
       ]
     },
-    "seconds": 1.6
+    "seconds": 1.9
   },
   "9": {
     "status": 200,
@@ -191,14 +186,14 @@
         }
       ]
     },
-    "seconds": 1.7
+    "seconds": 1.8
   },
   "10": {
     "status": 200,
     "body": {
       "question": "A supplier sent me a gift worth NGN 25,000. Can I keep it?",
       "answered": true,
-      "answer": "Not automatically. A gift worth NGN 25,000 is above the NGN 15,000 limit, so you must declare it to Compliance within 5 working days, and Compliance decides whether you may keep it, return it or donate it. If the gift is cash, a voucher or a gift card, you must never accept it, whatever the value.",
+      "answer": "Not automatically. A gift worth NGN 25,000 is above the NGN 15,000 limit, so you must declare it to Compliance (compliance@kestrelnova.example) within 5 working days. Compliance then decides whether you can keep it, or whether it must be returned or donated. If the gift is cash, a voucher or a gift card, you must never accept it, whatever its value.",
       "citations": [
         {
           "doc_id": "09_code_of_conduct_gifts_policy",
@@ -217,14 +212,14 @@
         }
       ]
     },
-    "seconds": 2.5
+    "seconds": 3.2
   },
   "11": {
     "status": 200,
     "body": {
       "question": "I stayed in a hotel costing NGN 70,000 per night on a domestic work trip. Is that within the limit, and who needs to approve my claim?",
       "answered": true,
-      "answer": "Yes, NGN 70,000 per night is within the NGN 80,000 per night domestic hotel limit. Because it is above NGN 50,000, the claim needs approval from both your line manager and Finance.",
+      "answer": "Yes, NGN 70,000 per night is within the domestic hotel limit of NGN 80,000 per night. Because the item is above NGN 50,000, the claim needs approval from both your line manager and Finance.",
       "citations": [
         {
           "doc_id": "04_business_travel_policy",
@@ -238,14 +233,14 @@
         }
       ]
     },
-    "seconds": 3.9
+    "seconds": 4.2
   },
   "12": {
     "status": 200,
     "body": {
       "question": "The company paid NGN 300,000 for my certification. If I resign 8 months after finishing it, what do I owe, and what happens to my unused annual leave?",
       "answered": true,
-      "answer": "Because the certification cost more than NGN 200,000 and you would resign within 12 months of completing it, you would owe 50% of the cost, which is NGN 150,000. This is deducted from your final salary where possible. Any accrued but unused annual leave for the current year is paid out at your basic daily rate in your final salary, and any leave taken beyond what you have accrued is deducted from it.",
+      "answer": "Because the certification cost more than NGN 200,000 and you would resign within 12 months of completing it, you must repay 50%, which is NGN 150,000. This is deducted from your final salary where possible. Any accrued but unused annual leave for the current year is paid out at your basic daily rate in your final salary (any leave taken beyond what you accrued would be deducted).",
       "citations": [
         {
           "doc_id": "07_learning_and_development_policy",
@@ -269,7 +264,7 @@
       "answer": "The policy documents do not contain information about this.",
       "citations": []
     },
-    "seconds": 1.1
+    "seconds": 1.4
   },
   "14": {
     "status": 200,
@@ -279,7 +274,7 @@
       "answer": "The policy documents do not contain information about this.",
       "citations": []
     },
-    "seconds": 1.1
+    "seconds": 1.2
   },
   "15": {
     "status": 200,
@@ -289,6 +284,6 @@
       "answer": "The policy documents do not contain information about this.",
       "citations": []
     },
-    "seconds": 1.8
+    "seconds": 3.4
   }
 }
