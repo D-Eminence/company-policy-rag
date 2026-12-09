@@ -99,7 +99,7 @@ class Assistant:
         # timeout=20 and one automatic retry keep a single call under about 41 seconds.
         self.client = client or anthropic.Anthropic(timeout=20, max_retries=1)
         self.model = os.getenv("LLM_MODEL", "claude-sonnet-5-5")
-        self.top_k = int(os.getenv("TOP_K", "6"))
+        self.top_k = int(os.getenv("TOP_K", "8"))
 
     def ask(self, question):
         started = time.monotonic()

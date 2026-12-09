@@ -1,0 +1,72 @@
+{
+  "_note": "Reference answers written by us from the policy documents (not provided by the assessors). 'chunks' = the sections that hold the answer; 'facts' = regexes that must all appear in a correct answer (case-insensitive).",
+  "1": {
+    "answerable": true,
+    "chunks": ["01_annual_leave_policy#3"],
+    "facts": ["\\b20\\b"]
+  },
+  "2": {
+    "answerable": true,
+    "chunks": ["01_annual_leave_policy#5"],
+    "facts": ["\\b5\\b", "31 March"]
+  },
+  "3": {
+    "answerable": true,
+    "chunks": ["02_sick_leave_policy#3"],
+    "facts": ["more than (2|two)"]
+  },
+  "4": {
+    "answerable": true,
+    "chunks": ["03_remote_and_hybrid_work_policy#1"],
+    "facts": ["Tuesday", "Thursday"]
+  },
+  "5": {
+    "answerable": true,
+    "chunks": ["04_business_travel_policy#2"],
+    "facts": ["21 (calendar )?days"]
+  },
+  "6": {
+    "answerable": true,
+    "chunks": ["05_expense_reimbursement_policy#2"],
+    "facts": ["30 days"]
+  },
+  "7": {
+    "answerable": true,
+    "chunks": ["06_it_equipment_and_security_policy#2"],
+    "facts": ["24 hours", "IT Support"]
+  },
+  "8": {
+    "answerable": true,
+    "chunks": ["07_learning_and_development_policy#1"],
+    "facts": ["400,000"]
+  },
+  "9": {
+    "answerable": true,
+    "chunks": ["08_parental_leave_policy#2"],
+    "facts": ["10 working days"]
+  },
+  "10": {
+    "answerable": true,
+    "chunks": ["09_code_of_conduct_gifts_policy#2"],
+    "facts": ["declar", "5 working days", "Compliance"]
+  },
+  "11": {
+    "answerable": true,
+    "chunks": [
+      "04_business_travel_policy#4",
+      "05_expense_reimbursement_policy#3"
+    ],
+    "facts": ["80,000", "Finance", "line manager"]
+  },
+  "12": {
+    "answerable": true,
+    "chunks": [
+      "07_learning_and_development_policy#4",
+      "01_annual_leave_policy#6"
+    ],
+    "facts": ["150,000", "(paid out|basic daily rate)"]
+  },
+  "13": { "answerable": false, "chunks": [], "facts": [] },
+  "14": { "answerable": false, "chunks": [], "facts": [] },
+  "15": { "answerable": false, "chunks": [], "facts": [] }
+}
