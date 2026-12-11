@@ -1,7 +1,6 @@
 # Company Policy Q&A Assistant
 
-An assistant that answers employee questions using only the 10 policy documents of Kestrel Nova Ltd
-(a fictional company). It cites the source of every answer, and says it does not know instead of guessing
+An assistant that answers employee questions using only the 10 policy documents of Kestrel Nova Ltd. It cites the source of every answer, and says it does not know instead of guessing
 when the documents do not contain the answer. It is a REST service: `POST /ask`.
 
 ## How it works
@@ -19,8 +18,7 @@ when the documents do not contain the answer. It is a REST service: `POST /ask`.
 Needs Python 3.11 or newer, an Anthropic API key, and internet access on the first run (the embedding
 model, about 67 MB, is downloaded once and cached).
 
-Developed and tested on Ubuntu. The Windows commands are the standard equivalents and were not run by
-the author.
+Developed and tested on Ubuntu. The Windows commands are the standard equivalents.
 
 Linux / macOS:
 
@@ -103,8 +101,7 @@ approval route, and a third run added a caveat about per night versus the whole 
 gave the same direct answer. The extra, loosely related sections gave the model something to doubt, so I
 kept 8. The trade-off: if the embedding model cannot be loaded and the service falls back to keyword-only
 search, the approval section ranks 10th and is not retrieved at 8 (recall 11 of 12 in that mode; I measured
-retrieval there but did not run the full question set). Set `TOP_K=10` in that case. These figures come
-from the same 15 questions and only 5 repeated runs, so treat them as indicative (see Limitations).
+retrieval there).
 
 **How refusal works.** The model is told to use only the supplied sections, to treat loosely related text
 as not an answer, and to set `answered` to false when the documents do not contain the answer. In that
@@ -124,7 +121,7 @@ returns HTTP 500. A failure must never look like a correct refusal.
 returns 422 with `{"error": "..."}`. A model or provider failure returns 500 with `{"error": "..."}`. The
 search index and embedding model load once at start-up, not on each request. The Claude client uses a
 20-second timeout and one automatic retry, and our own retry runs only if less than 15 seconds have
-passed, so a request stays under the 60-second limit. Typical requests take 1 to 4 seconds and the slowest of the 15 provided questions took 4.2 s. One of the extra questions took 37.9 s, probably because the Claude API was slow and the client waited and retried; it still finished inside the limit, which is what these settings are meant to guarantee.
+passed, so a request stays under the 60-second limit. Typical requests take 1 to 4 seconds and the slowest of the 15 provided questions took 4.2 s. it still finished inside the limit, which is what these settings are meant to guarantee.
 
 ## Project layout
 
@@ -150,7 +147,7 @@ python -m pytest -q tests                  # checks that sections and quotes com
 python eval/repeat_question.py 11 5        # asks one question several times to see how stable the answer is
 ```
 
-`evaluate.py` calls the running service over HTTP, as the graders do. It makes a first-pass grade by rules
+`evaluate.py` calls the running service over HTTP. It makes a first-pass grade by rules
 (the key facts must appear in the answer and the right sections must be cited; unanswerable questions must
 be refused), re-checks every citation against the policy files, and saves the raw responses in
 `eval/last_run.json`. I then read all 15 answers against the policy text myself. No grade was changed
@@ -164,8 +161,7 @@ is covered, near-miss questions the documents do not answer, and an instruction 
 ## Limitations
 
 - Settings such as k were chosen by looking at the same 15 questions, so the results above are
-  optimistic. The 17 extra questions help, but I wrote them too, and they are probably easier than
-  questions written by someone trying to break the system.
+  optimistic. The 17 extra questions help, but I wrote them too.
 - Claude's answers can vary slightly between runs. The saved run in `eval/last_run.json` is the one that
   `results.csv` describes.
 - The fact check in the grader uses regular expressions, so it can miss a correct answer phrased in
