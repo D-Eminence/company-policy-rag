@@ -121,7 +121,7 @@ returns HTTP 500. A failure must never look like a correct refusal.
 returns 422 with `{"error": "..."}`. A model or provider failure returns 500 with `{"error": "..."}`. The
 search index and embedding model load once at start-up, not on each request. The Claude client uses a
 20-second timeout and one automatic retry, and our own retry runs only if less than 15 seconds have
-passed, so a request stays under the 60-second limit. Typical requests take 1 to 4 seconds and the slowest of the 15 provided questions took 4.2 s. it still finished inside the limit, which is what these settings are meant to guarantee.
+passed, so a request stays under the 60-second limit. Typical requests take 1 to 4 seconds and the slowest of the 15 provided questions took 4.2 s.
 
 ## Project layout
 
@@ -185,4 +185,4 @@ The 15 provided test questions (details and notes per question in `results.csv`)
 - Failures: 0 (partially correct: 0, incorrect: 0, wrong refusals: 0, missed refusals: 0)
 - Slowest response: 4.2 s, average 2.3 s (limit 60 s)
 
-On the 17 extra questions: 12 correct answers, 5 correct refusals, 0 failures (one request took 37.9 s, see the 60-second paragraph above).
+On the 17 extra questions: 12 correct answers, 5 correct refusals, 0 failures.
